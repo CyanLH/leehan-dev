@@ -1,53 +1,34 @@
-@import "tailwindcss";
-
-@theme {
-  --color-background: #f8f8f7;
-  --color-foreground: #16171b;
-  --color-muted: #73757d;
-  --color-accent: #6260ff;
-  --color-line: #dddde1;
-  --font-sans: Arial, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-}
+@import "tailwindcss" source(none);
+@source "./";
+@source "../components/ridge";
+@source "../components/liquid-glass";
 
 @layer base {
   html {
-    @apply scroll-smooth scroll-pt-[34px] motion-reduce:scroll-auto;
+    scroll-behavior: smooth;
   }
-
   body {
-    @apply m-0 bg-background font-sans text-foreground antialiased has-[dialog[open]]:overflow-hidden;
-    background-image: radial-gradient(
-      ellipse at 65% 14%,
-      #fff9,
-      transparent 55%
-    );
+    margin: 0;
+    background: #102431;
+    color: #edf0e9;
+    -webkit-font-smoothing: antialiased;
   }
-
   a,
   button {
+    color: inherit;
     -webkit-tap-highlight-color: transparent;
-    @apply text-inherit;
   }
-
   a {
-    @apply no-underline;
+    text-decoration: none;
   }
-
   button {
-    @apply cursor-pointer border-0 bg-transparent;
+    cursor: pointer;
     font: inherit;
   }
-
-  button:focus-visible,
-  a:focus-visible {
-    @apply outline-2 outline-offset-6 outline-accent;
-  }
-
-  ::selection {
-    @apply bg-[#dcdcff];
-  }
-
   @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
     *,
     *::before,
     *::after {

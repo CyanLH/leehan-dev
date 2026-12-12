@@ -8,6 +8,8 @@ const eslintConfig = defineConfig([
   // Override default ignores of eslint-config-next.
   globalIgnores([
     // Default ignores of eslint-config-next:
+    // Vendored MIT-licensed registry sources, checked by TypeScript.
+    "components/liquid-glass/**",
     ".next/**",
     "out/**",
     "build/**",

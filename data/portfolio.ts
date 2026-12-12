@@ -1,9 +1,15 @@
 export const projects = [
   {
     name: "SuperClub Next",
+    slug: "superclub",
     description: "대규모 커뮤니티 플랫폼 개발 및 운영",
     tags: ["Next.js", "React", "TypeScript"],
-    thumbnail: "/images/thumbnail_superclub.png",
+    image: {
+      src: "/images/thumbnail_superclub.png",
+      alt: "SuperClub Next의 커뮤니티 피드와 게시글 화면",
+      width: 3420,
+      height: 1972,
+    },
     company: "DIVERSE · 2024.11 — 2026.07",
     intro: "사용자 경험부터 운영 품질까지, 커뮤니티의 전 과정을 연결했습니다.",
     details: [
@@ -15,9 +21,15 @@ export const projects = [
   },
   {
     name: "LAKUS",
+    slug: "lakus",
     description: "글로벌 실시간 공연·VOD 플랫폼",
     tags: ["Next.js", "HLS", "Kubernetes"],
-    thumbnail: "/images/thumbnail_lakus.jpg",
+    image: {
+      src: "/images/thumbnail_lakus.jpg",
+      alt: "LAKUS의 공연·VOD 목록과 아티스트 탐색 화면",
+      width: 960,
+      height: 1370,
+    },
     company: "라이브커넥트 · 2022.04 — 2024.04",
     intro:
       "전 세계의 팬과 공연을 연결하는 스트리밍 서비스를 설계하고 운영했습니다.",
@@ -30,9 +42,15 @@ export const projects = [
   },
   {
     name: "DIVERSE",
+    slug: "diverse",
     description: "공식 웹사이트 단독 구축 및 성능 최적화",
     tags: ["Next.js", "Three.js", "GSAP"],
-    thumbnail: "/images/thumbnail-diverse.png",
+    image: {
+      src: "/images/thumbnail-diverse.png",
+      alt: "DIVERSE 브랜드 홈페이지 첫 화면",
+      width: 3420,
+      height: 1972,
+    },
     company: "DIVERSE · 2024.11 — 2026.07",
     intro: "인터랙티브한 브랜드 경험과 안정적인 웹 성능을 함께 구현했습니다.",
     details: [
@@ -44,9 +62,15 @@ export const projects = [
   },
   {
     name: "enbrix",
+    slug: "enbrix",
     description: "에너지 관리·분석 서비스 프론트엔드",
     tags: ["React", "TypeScript", "Ant Design"],
-    thumbnail: "/images/thumbnail_enbrix.jpg",
+    image: {
+      src: "/images/thumbnail_enbrix.jpg",
+      alt: "enbrix의 클라우드 서비스와 스마트 디바이스 제품 구성도",
+      width: 452,
+      height: 379,
+    },
     company: "엔엑스테크놀로지 · 2020.01 — 2022.04",
     intro:
       "복잡한 에너지 데이터를 더 빠르고 명확하게 탐색할 수 있도록 개선했습니다.",
@@ -59,9 +83,15 @@ export const projects = [
   },
   {
     name: "CRETA",
+    slug: "creta",
     description: "글로벌 브랜드 웹사이트 및 API 연동",
     tags: ["Next.js", "ISR", "TypeScript"],
-    thumbnail: "/images/thumbnail_creta.png",
+    image: {
+      src: "/images/thumbnail_creta.png",
+      alt: "CRETA의 공개 브랜드 사이트",
+      width: 3420,
+      height: 1972,
+    },
     company: "DIVERSE · 2024.11 — 2026.07",
     intro: "콘텐츠 탐색부터 고객 문의까지 브랜드의 서비스 흐름을 연결했습니다.",
     details: [
@@ -71,9 +101,9 @@ export const projects = [
   },
   {
     name: "CRETA Admin",
+    slug: "creta-admin",
     description: "다국어 콘텐츠 운영을 위한 관리자 콘솔",
     tags: ["React", "CMS", "Quill"],
-    thumbnail: "/images/thumbnail_creta.png",
     company: "DIVERSE · 2024.11 — 2026.07",
     intro:
       "콘텐츠 운영자가 더 안정적으로 일할 수 있는 관리 도구를 만들었습니다.",
@@ -85,9 +115,15 @@ export const projects = [
   },
   {
     name: "CGP",
+    slug: "cgp",
     description: "글로벌 게임 플랫폼 사용자 경험 개선",
     tags: ["Next.js", "next-intl", "React"],
-    thumbnail: "/images/thumbnail_cgp.png",
+    image: {
+      src: "/images/thumbnail_cgp.png",
+      alt: "CGP의 게임 목록과 SuperClub 안내 화면",
+      width: 3420,
+      height: 1972,
+    },
     company: "DIVERSE · 2024.11 — 2026.07",
     intro:
       "언어와 디바이스의 경계를 넘어 일관된 게임 플랫폼 경험을 구현했습니다.",
@@ -98,9 +134,9 @@ export const projects = [
   },
   {
     name: "Liveconnect CHINA",
+    slug: "liveconnect-china",
     description: "중국 공연 스트리밍 및 운영 플랫폼",
     tags: ["Next.js", "AWS", "Docker"],
-    thumbnail: "/images/thumbnail_liveconnect.png",
     company: "라이브커넥트 · 2022.04 — 2024.04",
     intro: "공연 서비스의 프론트엔드부터 인프라 운영까지 담당했습니다.",
     details: [

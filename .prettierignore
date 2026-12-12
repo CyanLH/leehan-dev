@@ -9,3 +9,11 @@ package-lock.json
 next-env.d.ts
 *.tsbuildinfo
 AGENTS.md
+
+# Keep Liquid Glass registry formatting for upstream comparisons.
+components/liquid-glass/
+
+# Local review state and generated browser results
+.impeccable/
+test-results/
+playwright-report/
