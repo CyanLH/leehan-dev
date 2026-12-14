@@ -37,6 +37,12 @@ test("directory, old bookmarks, canonical URLs and PDF", async ({
       "href",
       path,
     );
+    await expect(
+      page.locator("#career").getByRole("link", {
+        name: project.name,
+        exact: true,
+      }),
+    ).toHaveAttribute("href", path);
     for (const direction of ["ridge", "proof"]) {
       const response = await request.get(
         "/spatial/" + direction + "/" + project.slug,
@@ -47,6 +53,15 @@ test("directory, old bookmarks, canonical URLs and PDF", async ({
     }
     await page.goto(path);
     await expect(page.locator("h1")).toHaveText(project.name);
+    await expect(page.locator("main > header > p")).toHaveText(project.company);
+    const card = "/share/" + project.slug + ".jpg";
+    await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
+      "content",
+      "https://leehan-dev.vercel.app" + card,
+    );
+    const preview = await request.get(card);
+    expect(preview.status()).toBe(200);
+    expect(preview.headers()["content-type"]).toContain("image/jpeg");
     await expect(page.locator("link[rel=canonical]")).toHaveAttribute(
       "href",
       "https://leehan-dev.vercel.app" + path,

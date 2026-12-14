@@ -239,7 +239,7 @@ export function RidgeCareer() {
           <h2 id="history-heading" lang="en">
             Experience
           </h2>
-          <p>2020 — 2026</p>
+          <p>2020 — 현재</p>
         </header>
         <ol aria-label="회사별 경력과 프로젝트">
           {careers.map((c) => (

@@ -1,4 +1,29 @@
+const aikiveCareer = {
+  date: "2026.11.01 — 현재",
+  duration: "재직 중",
+  name: "스튜디오프리윌루전",
+  role: "프론트엔드 개발",
+  products: "AI-Kive",
+  tags: ["Next.js", "React", "TypeScript", "Vitest"],
+};
+
 export const projects = [
+  {
+    name: aikiveCareer.products,
+    slug: "aikive",
+    description: "AI 영상 공모전 출품작 탐색과 통합 플레이어",
+    tags: aikiveCareer.tags,
+    company: `${aikiveCareer.name} · ${aikiveCareer.date}`,
+    intro:
+      "공모전 출품작을 한 목록에서 둘러보고 가로 영상과 쇼츠를 같은 플레이어에서 이어 볼 수 있게 했습니다.",
+    details: [
+      "각 열의 높이를 비교해 가장 낮은 열에 다음 카드를 배치했습니다. 가로 영상과 쇼츠가 섞인 목록에서 카드 사이의 빈 공간을 줄였습니다.",
+      "추천 화면이 어느 작품 뒤에 나왔는지 기록했습니다. ‘이전’을 누르면 직전 작품으로 돌아가고, 다시 ‘다음’을 누르면 같은 추천 화면이 열립니다.",
+      "재생 중에 필터를 바꾸거나 재생할 수 없는 작품을 건너뛸 때 어떤 영상이 이어지는지 Vitest로 검증했습니다.",
+      "모바일에서는 작품 정보와 조작 버튼의 높이를 각각 측정하고, 더 높은 쪽에 맞춰 자막을 올려 겹침을 막았습니다.",
+      "스크롤하면서 새로 불러온 카드도 노출 집계에 포함했습니다. 같은 화면에서 같은 카드가 여러 번 보여도 노출은 한 번만 집계했습니다.",
+    ],
+  },
   {
     name: "SuperClub Next",
     slug: "superclub",
@@ -146,6 +171,7 @@ export const projects = [
   },
 ];
 export const careers = [
+  aikiveCareer,
   {
     date: "2024.11 - 2026.07",
     duration: "1년 9개월",

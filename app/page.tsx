@@ -10,7 +10,7 @@ import "./ridge.css";
 
 export const metadata = pageMetadata(
   "이한 | 프론트엔드 엔지니어",
-  "6년 이상 React·Next.js 웹 서비스를 개발하고 운영한 이한의 포트폴리오. LAKUS와 enbrix의 성능 개선 사례, 여덟 프로젝트의 구현 기록과 경력을 소개합니다.",
+  `6년 이상 React·Next.js 웹 서비스를 개발하고 운영한 이한의 포트폴리오. AI-Kive의 영상 플레이어, LAKUS와 enbrix의 성능 개선 등 ${projects.length}개 프로젝트의 구현 기록과 경력을 소개합니다.`,
   "/",
   "/share/ridgeline.jpg",
   "설산의 능선 위로 Lee Han이라는 이름이 보이는 포트폴리오",
@@ -80,9 +80,9 @@ export default function Ridgeline() {
               <div className="ridge-bio">
                 <p>프론트엔드 엔지니어 · 6년 이상</p>
                 <h2>
-                  커뮤니티와 공연 스트리밍,
+                  AI 영상 플랫폼과 커뮤니티,
                   <br />
-                  에너지 분석 서비스를 만들었습니다.
+                  공연 스트리밍 서비스를 만듭니다.
                 </h2>
                 <a href="#work">
                   대표 사례 보기 <Glyph kind="down" />
